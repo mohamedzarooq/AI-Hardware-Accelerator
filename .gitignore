@@ -1,0 +1,14 @@
+# Rust build output
+target/
+
+# Editor / OS
+.vscode/
+Thumbs.db
+
+# Vivado generated files
+*.jou
+*.log
+.Xil/
+*.cache/
+*.runs/
+*.sim/
