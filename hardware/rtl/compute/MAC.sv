@@ -3,12 +3,14 @@
 
 
 module MAC(
-    input logic signed [7:0] x,
-    input logic signed [7:0] w,
+    input logic signed [7:0] a,
+    input logic signed [7:0] b,
     input logic en,
     input logic clk,
     input logic rst,
-    output logic signed [31:0] acc
+    output logic signed [31:0] acc,
+    output logic signed [7:0] a_out, 
+    output logic signed [7:0] b_out
 
 );
 
@@ -17,7 +19,9 @@ module MAC(
             acc <= '0;
         end
         else if(en) begin
-            acc <= acc + (x * w);
+            acc <= acc + (a * b);
+            a_out <= a;
+            b_out <= b;
         end
     end
 
