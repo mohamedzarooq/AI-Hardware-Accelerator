@@ -17,6 +17,8 @@ module MAC(
     always_ff @(posedge clk or posedge rst) begin
         if(rst) begin
             acc <= '0;
+            a_out <= '0;
+            b_out <= '0;
         end
         else if(en) begin
             acc <= acc + (a * b);
